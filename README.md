@@ -1,6 +1,6 @@
 # Java Chat Room
 
-A multithreaded client-server chat application built in Java, supporting multiple simultaneous clients with persistent chat history.
+A terminal-based, multithreaded client-server chat application built in Java, supporting multiple simultaneous clients with persistent chat history.
 
 ## How to Run
 
